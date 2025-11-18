@@ -1,0 +1,39 @@
+# NetBeans
+/nbproject/private/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Archivos compilados
+*.class
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Base de datos (Derby)
+derby.log
+
+# Configuracion local
+/nbproject/private/private.properties
+/nbproject/private/private.xml
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
